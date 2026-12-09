@@ -1,16 +1,44 @@
-## Hi there 👋
+### Hi, I'm Faizan Ali
 
-<!--
-**faizanali-DA/faizanali-DA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** bridging finance and analytics — turning banking data into business decisions.
 
-Here are some ideas to get you started:
+I spent 2+ years in retail banking at Bank AL Habib, where I saw millions in transactions flow through systems that nobody was analyzing. That gap led me to pursue a Master's in Data Analytics at HSE University, Moscow.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Now I combine domain expertise in financial services with SQL, Python, and Power BI to build analyses that drive real decisions — not just reports that get filed away.
+
+---
+
+#### Tools & Skills
+
+**Data Analysis:** SQL (PostgreSQL) · Python (pandas, NumPy) · R · Advanced Excel  
+**Visualization:** Power BI · DAX · Matplotlib · Seaborn  
+**Statistics:** Regression · Hypothesis Testing · Econometrics · Time Series  
+**Domain:** Retail Banking · Financial Modeling · Risk Analysis · Credit Scoring
+
+---
+
+#### Featured Projects
+
+| Project | What It Does | Built With |
+|---------|-------------|------------|
+| [SQL Data Cleaning](https://github.com/faizanali-DA/SQL_Data_Cleaning) | End-to-end data cleaning pipeline — NULLs, duplicates, type standardization | PostgreSQL |
+
+> More projects in progress — currently building a banking customer churn prediction model and a retail performance dashboard.
+
+---
+
+#### Background
+
+**MSc Data Analytics for Business & Economics** — HSE University, Moscow *(2024–present)*  
+**BBA Finance** — Sukkur IBA University *(2019–2023)* · Sindh Endowment Scholar · 3.09 CGPA  
+**Graduate Training Officer, Retail Banking** — Bank AL Habib *(2021–2023)*
+
+---
+
+#### Currently exploring
+
+Predictive modeling for customer churn · Econometric methods for causal inference · How banking data can build better financial products
+
+---
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizan-ali-2629b4233)
