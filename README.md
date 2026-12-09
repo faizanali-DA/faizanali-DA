@@ -2,7 +2,7 @@
 
 **Data Analyst** bridging finance and analytics — turning banking data into business decisions.
 
-I spent 2+ years in retail banking at Bank AL Habib, where I saw millions in transactions flow through systems that nobody was analyzing. That gap led me to pursue a Master's in Data Analytics at HSE University, Moscow.
+I spent 2+ years in retail banking at Bank AL Habib, where I saw millions in transactions flow through systems that nobody was analyzing. That gap led me to pursue a Master's in Data Analytics at HSE University, Moscow.hh
 
 Now I combine domain expertise in financial services with SQL, Python, Excel, and Power BI to build analyses that drive real decisions — not just reports that get filed away.
 
@@ -41,4 +41,4 @@ Predictive modeling for customer churn · Econometric methods for causal inferen
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizan-ali-2629b4233)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizanali-da)
