@@ -4,7 +4,7 @@
 
 I spent 2+ years in retail banking at Bank AL Habib, where I saw millions in transactions flow through systems that nobody was analyzing. That gap led me to pursue a Master's in Data Analytics at HSE University, Moscow.
 
-Now I combine domain expertise in financial services with SQL, Python, and Power BI to build analyses that drive real decisions — not just reports that get filed away.
+Now I combine domain expertise in financial services with SQL, Python, Excel, and Power BI to build analyses that drive real decisions — not just reports that get filed away.
 
 ---
 
