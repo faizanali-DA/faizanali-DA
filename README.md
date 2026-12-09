@@ -10,9 +10,9 @@ Now I combine domain expertise in financial services with SQL, Python, Excel, an
 
 #### Tools & Skills
 
-**Data Analysis:** SQL (PostgreSQL) · Python (pandas, NumPy) · R · Advanced Excel  
+**Data Analysis:** SQL (PostgreSQL) · Python (learning) · R · Advanced Excel  
 **Visualization:** Power BI · DAX · Matplotlib · Seaborn  
-**Statistics:** Regression · Hypothesis Testing · Econometrics · Time Series  
+**Statistics:** EDA · Descriptive Statistics · Regression · Hypothesis Testing  
 **Domain:** Retail Banking · Financial Modeling · Risk Analysis · Credit Scoring
 
 ---
