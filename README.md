@@ -29,9 +29,9 @@ Now I combine domain expertise in financial services with SQL, Python, Excel, an
 
 #### Background
 
-**MSc Data Analytics for Business & Economics** — HSE University, Moscow *(2024–present)*  
+**MSc Data Analytics for Business & Economics** — HSE University, Saint Petersburg *(2024–present)*  
 **BBA Finance** — Sukkur IBA University *(2019–2023)* · Sindh Endowment Scholar · 3.09 CGPA  
-**Graduate Training Officer, Retail Banking** — Bank AL Habib *(2021–2023)*
+**Graduate Training Officer, Retail Banking** — Bank AL Habib *(2023–2025)*
 
 ---
 
