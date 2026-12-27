@@ -22,9 +22,6 @@ I build end-to-end analytics solutions — from data cleaning and transformation
 | Project | What It Does | Built With |
 |---------|--------------|------------|
 | [SQL Data Cleaning](https://github.com/faizanali-DA/SQL_Data_Cleaning) | End-to-end data cleaning pipeline — NULLs, duplicates, type standardization | PostgreSQL |
-
-> More projects in progress — currently building a banking customer churn prediction model and a retail performance dashboard.
-
 ---
 
 #### Background
