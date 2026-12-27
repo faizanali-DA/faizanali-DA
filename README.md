@@ -10,9 +10,9 @@ I build end-to-end analytics solutions — from data cleaning and transformation
 
 #### Tools & Skills
 
-**Data Analysis:** SQL (PostgreSQL) · Python · R · Advanced Excel
-**Visualization:** Power BI · DAX · Matplotlib · Seaborn
-**Statistics:** EDA · Descriptive Statistics · Regression · Hypothesis Testing · Predictive Modeling
+**Data Analysis:** SQL (PostgreSQL) · Python · R · Advanced Excel 
+**Visualization:** Power BI · DAX · Matplotlib · Seaborn 
+**Statistics:** EDA · Descriptive Statistics · Regression · Hypothesis Testing · Predictive Modeling 
 **Domain:** Retail Banking · Financial Modeling · Risk Analysis · Credit Scoring · Customer Analytics
 
 ---
