@@ -29,7 +29,7 @@ I build end-to-end analytics solutions — from data cleaning and transformation
 
 #### Background
 
-**MSc Data Analytics for Business & Economics** — HSE University, Moscow *(Sep 2025 – present)*
+**MSc Data Analytics for Business & Economics** — HSE University, Saint Petersburg *(Sep 2025 – present)*
 **BBA Finance** — Sukkur IBA University *(Aug 2018 – Oct 2022)* · Sindh Endowment Scholar · 3.09 CGPA
   **Graduate Training Officer, Retail Banking** — Bank AL Habib *(Jun 2023 – Aug 2025)*
 
