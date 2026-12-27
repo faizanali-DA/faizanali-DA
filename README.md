@@ -1,26 +1,26 @@
 ### Hi, I'm Faizan Ali
 
-**Data Analyst** bridging finance and analytics — turning banking data into business decisions.
+**Data Analyst | Finance & Analytics | SQL · Python · R · Power BI · Advanced Excel**
 
-I spent 2+ years in retail banking at Bank AL Habib, where I saw millions in transactions flow through systems that nobody was analyzing. That gap led me to pursue a Master's in Data Analytics at HSE University, Moscow.hh
+I bring 2+ years of hands-on experience in retail banking at **Bank AL Habib**, where I turned raw transaction data into dashboards and reports that drove real business decisions. Now pursuing an **MSc in Data Analytics** at HSE University, I'm deepening my skills in predictive modeling, econometrics, and machine learning.
 
-Now I combine domain expertise in financial services with SQL, Python, Excel, and Power BI to build analyses that drive real decisions — not just reports that get filed away.
+I build end-to-end analytics solutions — from data cleaning and transformation to interactive dashboards and statistical analysis — focused on financial services, risk, and customer insights.
 
 ---
 
 #### Tools & Skills
 
-**Data Analysis:** SQL (PostgreSQL) · Python (learning) · R · Advanced Excel  
-**Visualization:** Power BI · DAX · Matplotlib · Seaborn  
-**Statistics:** EDA · Descriptive Statistics · Regression · Hypothesis Testing  
-**Domain:** Retail Banking · Financial Modeling · Risk Analysis · Credit Scoring
+**Data Analysis:** SQL (PostgreSQL) · Python · R · Advanced Excel
+**Visualization:** Power BI · DAX · Matplotlib · Seaborn
+**Statistics:** EDA · Descriptive Statistics · Regression · Hypothesis Testing · Predictive Modeling
+**Domain:** Retail Banking · Financial Modeling · Risk Analysis · Credit Scoring · Customer Analytics
 
 ---
 
 #### Featured Projects
 
 | Project | What It Does | Built With |
-|---------|-------------|------------|
+|---------|--------------|------------|
 | [SQL Data Cleaning](https://github.com/faizanali-DA/SQL_Data_Cleaning) | End-to-end data cleaning pipeline — NULLs, duplicates, type standardization | PostgreSQL |
 
 > More projects in progress — currently building a banking customer churn prediction model and a retail performance dashboard.
@@ -29,9 +29,9 @@ Now I combine domain expertise in financial services with SQL, Python, Excel, an
 
 #### Background
 
-**MSc Data Analytics for Business & Economics** — HSE University, Saint Petersburg *(2024–present)*  
-**BBA Finance** — Sukkur IBA University *(2019–2023)* · Sindh Endowment Scholar · 3.09 CGPA  
-**Graduate Training Officer, Retail Banking** — Bank AL Habib *(2023–2025)*
+**MSc Data Analytics for Business & Economics** — HSE University, Moscow *(Sep 2025 – present)*
+**BBA Finance** — Sukkur IBA University *(Aug 2018 – Oct 2022)* · Sindh Endowment Scholar · 3.09 CGPA
+  **Graduate Training Officer, Retail Banking** — Bank AL Habib *(Jun 2023 – Aug 2025)*
 
 ---
 
